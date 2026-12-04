@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://biramentv-ux.github.io/sitemap.xml
