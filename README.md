@@ -8,6 +8,7 @@ An original static website built with HTML, CSS, JavaScript and vector artwork.
 
 ## Featured systems
 
+- [Векът на ИИ / The AI Age — public Bulgarian AI publication](https://vekat-na-ai.vercel.app/) · [Independent comparisons](https://vekat-na-ai.vercel.app/benchmarks.html) · [AI school and hardware calculator](https://vekat-na-ai.vercel.app/school.html)
 - [DYRAXIUM · Светлина и код — 42 курса, 970 урока, 4 езика на интерфейса и 150-часов Ethical Hacking Masterclass](https://shkola.dyrakarmy.eu/)
 - [P2P Secure Messenger — source](https://github.com/biramentv-ux/p2p-pure) · [Public Hugging Face showcase](https://huggingface.co/spaces/DyrakArmy/p2p-secure-messenger) · [App](https://dyrakarmy.online/)
 - [DYRAK AI Lab on Hugging Face](https://huggingface.co/spaces/DyrakArmy/command-center)
