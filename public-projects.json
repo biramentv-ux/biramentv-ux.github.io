@@ -164,13 +164,13 @@
       "repo": "web-game-2multiple-",
       "kind": "project",
       "tag": [
-        "ALPHA / ДВЕ ИГРИ",
-        "ALPHA / TWO GAMES"
+        "RACING / ALPHA",
+        "RACING / ALPHA"
       ],
       "mark": "DR",
-      "title": "Dyrak Games",
-      "bg": "Dyrak Racing Multiplayer (до 10 играчи) и отделна GTA Collection от оригинални аркадни демота. Реалните теренни приемателни тестове предстоят.",
-      "en": "Dyrak Racing Multiplayer (up to 10 players) and a separate GTA Collection of original arcade demos. Real-device field acceptance remains pending.",
+      "title": "Dyrak Racing",
+      "bg": "Dyrak Racing Multiplayer с частни стаи до 10 играчи и експериментални OSM карти на София и Пловдив. Реалните теренни приемателни тестове предстоят.",
+      "en": "Dyrak Racing Multiplayer with private rooms for up to 10 players and experimental Sofia and Plovdiv OSM maps. Real-device field acceptance remains pending.",
       "links": [
         [
           "Код",
@@ -181,11 +181,6 @@
           "Racing",
           "Racing",
           "https://web-game-2multiple.vercel.app/"
-        ],
-        [
-          "GTA Collection",
-          "GTA Collection",
-          "https://web-game-2multiple.vercel.app/gta-collection.html"
         ]
       ],
       "github": {

@@ -14,7 +14,7 @@ The **public GitHub Pages portfolio** for [biramentv-ux](https://github.com/bira
 - [P2P Secure Messenger — source](https://github.com/biramentv-ux/p2p-pure) · [Public Hugging Face showcase](https://huggingface.co/spaces/DyrakArmy/p2p-secure-messenger) · [App](https://dyrakarmy.online/). Cryptography has not received an independent audit.
 - [DYRAK AI Lab on Hugging Face](https://huggingface.co/spaces/DyrakArmy/command-center) — a showcase, not a hosted LLM.
 - [FarsT / ORBIT DJ Studio](https://github.com/biramentv-ux/reverse-en-) · [Public web beta](https://orbit-dj-studio.vercel.app/). Native professional parity remains unverified.
-- [Dyrak Games](https://github.com/biramentv-ux/web-game-2multiple-) · [Dyrak Racing public alpha](https://web-game-2multiple.vercel.app/) · [GTA Collection](https://web-game-2multiple.vercel.app/gta-collection.html). Separate games; original arcade demos, not commercial Rockstar games or DLC.
+- [Dyrak Racing](https://github.com/biramentv-ux/web-game-2multiple-) · [Public multiplayer alpha](https://web-game-2multiple.vercel.app/). Real-device field acceptance remains pending.
 - [ClaimRadar BG — source](https://github.com/biramentv-ux/claimradar-bg) · [Hugging Face demo](https://huggingface.co/spaces/DyrakArmy/claimradar-bg), which may sleep.
 
 ## Public GitHub inventory
@@ -27,7 +27,7 @@ Checked 25 December 2026 against the public GitHub repository list: 9 repositori
 | [svetlina-i-kod](https://github.com/biramentv-ux/svetlina-i-kod) | Education |
 | [claimradar-bg](https://github.com/biramentv-ux/claimradar-bg) | Public demo source |
 | [reverse-en-](https://github.com/biramentv-ux/reverse-en-) | Audio engineering beta |
-| [web-game-2multiple-](https://github.com/biramentv-ux/web-game-2multiple-) | Games / public alpha |
+| [web-game-2multiple-](https://github.com/biramentv-ux/web-game-2multiple-) | Multiplayer racing / public alpha |
 | [p2p-pure-releases](https://github.com/biramentv-ux/p2p-pure-releases) | Distribution and release archive |
 | [biramentv-ux](https://github.com/biramentv-ux/biramentv-ux) | Public profile |
 | [biramentv-ux.github.io](https://github.com/biramentv-ux/biramentv-ux.github.io) | Public portfolio |
