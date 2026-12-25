@@ -6,6 +6,12 @@
   const progress = document.querySelector(".reading-progress");
   const filters = Array.from(document.querySelectorAll(".filter"));
   const cards = Array.from(document.querySelectorAll(".lab-card"));
+  const catalogCards = Array.from(document.querySelectorAll(".catalog-card"));
+  const catalogFilters = Array.from(document.querySelectorAll(".catalog-filter"));
+  const catalogInput = document.querySelector("#catalog-search");
+  const catalogStatus = document.querySelector("#catalog-status");
+  const catalogEmpty = document.querySelector("#catalog-empty");
+  let catalogType = "all";
   function readPreference(key) {
     try { return localStorage.getItem(key); } catch (_) { return null; }
   }
@@ -26,6 +32,11 @@
     langButton.textContent = lang === "bg" ? "EN" : "BG";
     langButton.setAttribute("aria-label", lang === "bg" ? "Switch to English" : "Превключване на български");
     savePreference("dyrakarmylab-lang", lang);
+    if (catalogInput) {
+      catalogInput.placeholder = catalogInput.getAttribute("data-" + lang + "-placeholder") || "";
+      updateCatalog();
+    }
+    updateTheme();
   }
   langButton.addEventListener("click", () => {
     lang = lang === "bg" ? "en" : "bg";
@@ -40,7 +51,7 @@
     root.dataset.theme = theme;
     themeButton.textContent = theme === "dark" ? "☼" : "☾";
     themeButton.setAttribute("aria-label", theme === "dark" ? (lang === "bg" ? "Светла тема" : "Switch to light theme") : (lang === "bg" ? "Тъмна тема" : "Switch to dark theme"));
-    document.querySelector('meta[name="theme-color"]').setAttribute("content", theme === "dark" ? "#0c0f16" : "#f7f4ec");
+    document.querySelector('meta[name="theme-color"]').setAttribute("content", theme === "dark" ? "#0a101a" : "#f4f6ef");
     savePreference("dyrakarmylab-theme", theme);
   }
   themeButton.addEventListener("click", () => {
@@ -60,6 +71,42 @@
         card.hidden = current !== "all" && card.dataset.category !== current;
       }
     });
+  }
+
+  function normalize(value) {
+    return String(value || "").normalize("NFKC").toLocaleLowerCase();
+  }
+  function updateCatalog() {
+    if (!catalogInput || !catalogStatus || !catalogEmpty) return;
+    const terms = normalize(catalogInput.value).trim().split(/\s+/).filter(Boolean);
+    let shown = 0;
+    for (const card of catalogCards) {
+      const bilingual = Array.from(card.querySelectorAll("[data-bg][data-en]"))
+        .map(el => el.dataset.bg + " " + el.dataset.en).join(" ");
+      const haystack = normalize([card.textContent, bilingual, card.dataset.repository].join(" "));
+      const match = (catalogType === "all" || card.dataset.kind === catalogType)
+        && terms.every(term => haystack.includes(term));
+      card.hidden = !match;
+      if (match) shown += 1;
+    }
+    catalogStatus.textContent = lang === "bg"
+      ? shown + " от " + catalogCards.length + " записа · проверено на 25.12.2026"
+      : shown + " of " + catalogCards.length + " entries · checked 25 Dec 2026";
+    catalogEmpty.hidden = shown !== 0;
+  }
+  if (catalogInput) {
+    catalogInput.addEventListener("input", updateCatalog);
+    for (const button of catalogFilters) {
+      button.addEventListener("click", () => {
+        catalogType = button.dataset.catalogFilter;
+        for (const choice of catalogFilters) {
+          const selected = choice === button;
+          choice.classList.toggle("active", selected);
+          choice.setAttribute("aria-pressed", selected ? "true" : "false");
+        }
+        updateCatalog();
+      });
+    }
   }
 
   let frameScheduled = false;

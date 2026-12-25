@@ -1,40 +1,46 @@
-# DYRAKARMY — LIGHT & CODE
+# DYRAKARMY — LIGHT & CODE / NETWORK EDITION
 
 The **public GitHub Pages portfolio** for [biramentv-ux](https://github.com/biramentv-ux).
 
-**Live site:** https://biramentv-ux.github.io/
+- **Live site:** https://biramentv-ux.github.io/
+- **Complete public catalog:** https://biramentv-ux.github.io/#catalog
+- **Common visual identity:** https://biramentv-ux.github.io/brand.html
+- **Project data:** [public-projects.json](public-projects.json)
 
-An original static website built with HTML, CSS, JavaScript and vector artwork.
+## Featured public systems
 
-## Featured systems
+- [Векът на ИИ / The AI Age — public Bulgarian AI publication](https://ai.dyrakarmy.eu/) · [Independent comparisons](https://ai.dyrakarmy.eu/benchmarks.html) · [AI school](https://ai.dyrakarmy.eu/school.html) · [Alternate host](https://vekat-na-ai.vercel.app/).
+- [DYRAXIUM · Светлина и код](https://shkola.dyrakarmy.eu/) — documented 44 courses, eight paths, four interface languages; [Hugging Face showcase](https://huggingface.co/spaces/DyrakArmy/svetlina-i-kod).
+- [P2P Secure Messenger — source](https://github.com/biramentv-ux/p2p-pure) · [Public Hugging Face showcase](https://huggingface.co/spaces/DyrakArmy/p2p-secure-messenger) · [App](https://dyrakarmy.online/). Cryptography has not received an independent audit.
+- [DYRAK AI Lab on Hugging Face](https://huggingface.co/spaces/DyrakArmy/command-center) — a showcase, not a hosted LLM.
+- [FarsT / ORBIT DJ Studio](https://github.com/biramentv-ux/reverse-en-) · [Public web beta](https://orbit-dj-studio.vercel.app/). Native professional parity remains unverified.
+- [Dyrak Games](https://github.com/biramentv-ux/web-game-2multiple-) · [Dyrak Racing public alpha](https://web-game-2multiple.vercel.app/) · [GTA Collection](https://web-game-2multiple.vercel.app/gta-collection.html). Separate games; original arcade demos, not commercial Rockstar games or DLC.
+- [ClaimRadar BG — source](https://github.com/biramentv-ux/claimradar-bg) · [Hugging Face demo](https://huggingface.co/spaces/DyrakArmy/claimradar-bg), which may sleep.
 
-- [Векът на ИИ / The AI Age — public Bulgarian AI publication](https://vekat-na-ai.vercel.app/) · [Independent comparisons](https://vekat-na-ai.vercel.app/benchmarks.html) · [AI school and hardware calculator](https://vekat-na-ai.vercel.app/school.html)
-- [DYRAXIUM · Светлина и код — 42 курса, 970 урока, 4 езика на интерфейса и 150-часов Ethical Hacking Masterclass](https://shkola.dyrakarmy.eu/)
-- [P2P Secure Messenger — source](https://github.com/biramentv-ux/p2p-pure) · [Public Hugging Face showcase](https://huggingface.co/spaces/DyrakArmy/p2p-secure-messenger) · [App](https://dyrakarmy.online/)
-- [DYRAK AI Lab on Hugging Face](https://huggingface.co/spaces/DyrakArmy/command-center)
-- [ORBIT DJ Studio](https://github.com/biramentv-ux/reverse-en-)
-- [dyrakDGram — independent Telegram client (alpha; real-account acceptance pending)](https://github.com/biramentv-ux/dyrakDGram)
-- [Dyrak Racing — 2–10 multiplayer rooms, Sofia OSM preview and Plovdiv geodata (alpha)](https://github.com/biramentv-ux/web-game-2multiple-)
-- [ClaimRadar BG — Bulgarian claim-analysis demo (HF Space may sleep)](https://huggingface.co/spaces/DyrakArmy/claimradar-bg)
-- [Concrete Empire — original Bulgarian browser/mobile MMORPG in development](https://github.com/biramentv-ux/bgmaffia)
+## Public GitHub inventory
 
-## Design
+Checked 25 December 2026 against the public GitHub repository list: 9 repositories. All are represented in the catalog. Four public Hugging Face Spaces are also represented; shared resources are not counted as separate products.
 
-Original DYRAKARMY Light & Code branding. Responsive layout, BG/EN language toggle, dark/light themes, filtered laboratory projects and professional identity.
+| Repository | Role |
+|---|---|
+| [p2p-pure](https://github.com/biramentv-ux/p2p-pure) | Product source |
+| [svetlina-i-kod](https://github.com/biramentv-ux/svetlina-i-kod) | Education |
+| [claimradar-bg](https://github.com/biramentv-ux/claimradar-bg) | Public demo source |
+| [reverse-en-](https://github.com/biramentv-ux/reverse-en-) | Audio engineering beta |
+| [web-game-2multiple-](https://github.com/biramentv-ux/web-game-2multiple-) | Games / public alpha |
+| [p2p-pure-releases](https://github.com/biramentv-ux/p2p-pure-releases) | Distribution and release archive |
+| [biramentv-ux](https://github.com/biramentv-ux/biramentv-ux) | Public profile |
+| [biramentv-ux.github.io](https://github.com/biramentv-ux/biramentv-ux.github.io) | Public portfolio |
+| [AgentGPT](https://github.com/biramentv-ux/AgentGPT) | Upstream fork of [reworkd/AgentGPT](https://github.com/reworkd/AgentGPT) |
 
+The independent AI publication and AI Lab showcase are listed separately in the directory. Repository and homepage availability is not a production or physical-device certification. Private or unavailable repositories are not part of this public inventory.
 
-## Portfolio synchronization
+## Design and synchronization
 
-The public portfolio is checked against the linked GitHub repositories and Hugging Face Spaces. The editorial descriptions are snapshots of documented functionality, not a claim that every alpha feature has passed physical-device validation or production security review. Verify source README files, the latest `main` SHA and GitHub Pages deployment when publishing updates.
+Original DYRAKARMY Light & Code Network identity, responsive layout, BG/EN toggle, dark/light themes, filtered laboratory projects, searchable public directory and [shared style tokens](DESIGN.md). Update `public-projects.json` and the static directory together from public sources. Preserve all editorial qualifications and test the original functions before publishing.
 
 ## Hosting
 
-This repository is named \`biramentv-ux.github.io\`, which is the GitHub Pages **user-site** repository. Publish from **main / (root)** in Settings → Pages.
-
-No custom CNAME, external DNS modifications or hosting fees are required.
-
-The \`index.html\`, \`style.css\`, \`main.js\` and \`assets/*.svg\` files are enough to render the website. The \`.nojekyll\` flag prevents Jekyll processing.
-
-**Security:** A static site. It does not host account credentials, process payments, run AI inference, or offer any service backend.
+GitHub Pages user-site repository. Existing **main / (root)** publishing source. No custom CNAME, external DNS modifications, hosting fees, external fonts or analytics are required. The site is built with HTML, CSS, JS and original vector artwork, with the existing `.nojekyll` flag.
 
 **Build. Teach. Protect.**

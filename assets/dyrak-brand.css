@@ -1,0 +1,74 @@
+/* DYRAKARMY / LIGHT + CODE — Network edition v1.0, shared visual primitives.
+ * The file has no external assets, scripts or tracking.
+ * Optional: [data-theme="light"] on the root. Legacy portfolio aliases included.
+ */
+:root {
+  color-scheme: dark;
+  --da-bg: #0a101a;
+  --da-surface: #121b2a;
+  --da-raised: #1a2636;
+  --da-panel: #111827;
+  --da-ink: #f3f7f5;
+  --da-soft: #d3dddf;
+  --da-muted: #a9b9c9;
+  --da-faint: #91a1b0;
+  --da-primary: #b7f47c;
+  --da-primary-strong: #b7f47c;
+  --da-primary-hover: #d6ffb1;
+  --da-on-primary: #142211;
+  --da-secondary: #7bdcda;
+  --da-violet: #baadff;
+  --da-warm: #ffba73;
+  --da-border: #344356;
+  --da-border-strong: #506075;
+  --da-glow: rgb(183 244 124 / 12%);
+  --da-shadow: 0 18px 48px rgb(0 0 0 / 24%);
+  --da-radius: 17px;
+  --da-radius-sm: 10px;
+  --da-sans: Inter, "Segoe UI", Arial, sans-serif;
+  --da-serif: Literata, Georgia, "Times New Roman", serif;
+  --da-mono: "JetBrains Mono", Consolas, Menlo, monospace;
+  --da-motion: 220ms cubic-bezier(.2,.7,.2,1);
+  --bg: var(--da-bg); --surface: var(--da-surface); --raised: var(--da-raised);
+  --panel: var(--da-panel); --ink: var(--da-ink); --soft: var(--da-soft);
+  --muted: var(--da-muted); --faint: var(--da-faint); --accent: var(--da-primary);
+  --accent-strong: var(--da-primary-strong); --second: var(--da-secondary);
+  --line: var(--da-border); --line-strong: var(--da-border-strong);
+  --warm-glow: var(--da-glow); --shadow: var(--da-shadow);
+  --sans: var(--da-sans); --serif: var(--da-serif); --mono: var(--da-mono);
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --da-bg: #f4f6ef;
+  --da-surface: #fffef9;
+  --da-raised: #e8eee1;
+  --da-panel: #edf2e8;
+  --da-ink: #172621;
+  --da-soft: #354b46;
+  --da-muted: #4a605b;
+  --da-faint: #526861;
+  --da-primary: #31602a;
+  --da-primary-strong: #a9e77d;
+  --da-primary-hover: #c3f5a4;
+  --da-on-primary: #142211;
+  --da-secondary: #08676a;
+  --da-violet: #6552a5;
+  --da-warm: #9c4b0d;
+  --da-border: #cdd9c7;
+  --da-border-strong: #8da78f;
+  --da-glow: rgb(64 121 46 / 10%);
+  --da-shadow: 0 16px 42px rgb(35 70 42 / 10%);
+  --bg: var(--da-bg); --surface: var(--da-surface); --raised: var(--da-raised);
+  --panel: var(--da-panel); --ink: var(--da-ink); --soft: var(--da-soft);
+  --muted: var(--da-muted); --faint: var(--da-faint); --accent: var(--da-primary);
+  --accent-strong: var(--da-primary-strong); --second: var(--da-secondary);
+  --line: var(--da-border); --line-strong: var(--da-border-strong);
+  --warm-glow: var(--da-glow); --shadow: var(--da-shadow);
+}
+.da-brand-panel {background:var(--da-surface);color:var(--da-ink);border:1px solid var(--da-border);border-radius:var(--da-radius);padding:clamp(18px,3vw,32px)}
+.da-brand-badge {display:inline-flex;align-items:center;gap:8px;font:700 11px/1.3 var(--da-mono);color:var(--da-secondary);border:1px solid var(--da-border);border-radius:99px;padding:8px 12px}
+.da-brand-badge::before {content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.da-brand-button {display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;background:var(--da-primary-strong);color:var(--da-on-primary);border-radius:99px;font:800 13px var(--da-sans);text-decoration:none;transition:background var(--da-motion)}
+.da-brand-button:hover {background:var(--da-primary-hover)}
+.da-brand-button:focus-visible {outline:3px solid var(--da-primary);outline-offset:3px}
+@media (prefers-reduced-motion: reduce) { .da-brand-button {transition:none} }

@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "snapshotDate": "2026-12-25",
+  "inventorySources": [
+    "https://github.com/biramentv-ux?tab=repositories",
+    "https://api.github.com/users/biramentv-ux/repos?per_page=100",
+    "https://huggingface.co/api/spaces?author=DyrakArmy&limit=100"
+  ],
+  "counts": {
+    "publicGitHubRepositories": 9,
+    "publicHuggingFaceSpaces": 4,
+    "standaloneProjectWebsites": 5,
+    "entries": 11
+  },
+  "entries": [
+    {
+      "id": "p2p-secure",
+      "repo": "p2p-pure",
+      "kind": "project",
+      "tag": [
+        "ПУБЛИЧЕН КОД",
+        "PUBLIC SOURCE"
+      ],
+      "mark": "P2P",
+      "title": "P2P Secure Messenger",
+      "bg": "WebRTC и комуникация с локална идентичност. Публично приложение и издания; криптографията няма независим одит.",
+      "en": "WebRTC communications and local identity. Public app and releases; cryptography has no independent audit.",
+      "links": [
+        [
+          "Код",
+          "Source",
+          "https://github.com/biramentv-ux/p2p-pure"
+        ],
+        [
+          "Сайт",
+          "Website",
+          "https://dyrakarmy.online/"
+        ],
+        [
+          "HF Space",
+          "HF Space",
+          "https://huggingface.co/spaces/DyrakArmy/p2p-secure-messenger"
+        ]
+      ],
+      "github": {
+        "fullName": "biramentv-ux/p2p-pure",
+        "language": "TypeScript",
+        "defaultBranch": "main",
+        "public": true,
+        "fork": false,
+        "archived": false,
+        "lastPush": "2026-12-21T01:10:42Z"
+      }
+    },
+    {
+      "id": "dyraxium",
+      "repo": "svetlina-i-kod",
+      "kind": "project",
+      "tag": [
+        "ОБРАЗОВАНИЕ",
+        "EDUCATION"
+      ],
+      "mark": "DX",
+      "title": "DYRAXIUM · Светлина и код",
+      "bg": "Свободна технологична академия. Документацията посочва 44 курса, 8 пътеки и 4 езика на интерфейса.",
+      "en": "Free technology academy. Documentation reports 44 courses, 8 learning paths and 4 interface languages.",
+      "links": [
+        [
+          "Код",
+          "Source",
+          "https://github.com/biramentv-ux/svetlina-i-kod"
+        ],
+        [
+          "Академия",
+          "Academy",
+          "https://shkola.dyrakarmy.eu/"
+        ],
+        [
+          "HF Space",
+          "HF Space",
+          "https://huggingface.co/spaces/DyrakArmy/svetlina-i-kod"
+        ]
+      ],
+      "github": {
+        "fullName": "biramentv-ux/svetlina-i-kod",
+        "language": "TypeScript",
+        "defaultBranch": "main",
+        "public": true,
+        "fork": false,
+        "archived": false,
+        "lastPush": "2026-12-08T01:47:59Z"
+      }
+    },
+    {
+      "id": "ai-age",
+      "kind": "project",
+      "tag": [
+        "ПУБЛИЧНА МЕДИЯ",
+        "PUBLIC PUBLICATION"
+      ],
+      "mark": "AI",
+      "title": "Векът на ИИ",
+      "bg": "Български портал за новини, изследвания, сравнения и ИИ училище. Публична статична медия, не тренировъчен модел.",
+      "en": "Bulgarian AI news, research, comparisons and AI school. Public static publication, not a model.",
+      "links": [
+        [
+          "Медия",
+          "Publication",
+          "https://ai.dyrakarmy.eu/"
+        ],
+        [
+          "Бенчмаркове",
+          "Benchmarks",
+          "https://ai.dyrakarmy.eu/benchmarks.html"
+        ],
+        [
+          "ИИ училище",
+          "AI school",
+          "https://ai.dyrakarmy.eu/school.html"
+        ]
+      ]
+    },
+    {
+      "id": "orbit",
+      "repo": "reverse-en-",
+      "kind": "project",
+      "tag": [
+        "БЕТА / ПРОТОТИП",
+        "BETA / PROTOTYPE"
+      ],
+      "mark": "DJ",
+      "title": "FarsT · DyrakArmySTUDIO",
+      "bg": "ORBIT/VECTOR DJ разработка с DSP, декове и контролери. Публичният браузърен изглед не доказва нативен ASIO/DVS паритет.",
+      "en": "ORBIT/VECTOR DJ engineering, DSP, decks and controllers. Public browser UI does not imply native ASIO/DVS parity.",
+      "links": [
+        [
+          "Код",
+          "Source",
+          "https://github.com/biramentv-ux/reverse-en-"
+        ],
+        [
+          "Уеб бета",
+          "Web beta",
+          "https://orbit-dj-studio.vercel.app/"
+        ],
+        [
+          "Документация",
+          "Docs",
+          "https://github.com/biramentv-ux/reverse-en-/blob/main/README.md"
+        ]
+      ],
+      "github": {
+        "fullName": "biramentv-ux/reverse-en-",
+        "language": "JavaScript",
+        "defaultBranch": "main",
+        "public": true,
+        "fork": false,
+        "archived": false,
+        "lastPush": "2026-12-04T10:35:07Z"
+      }
+    },
+    {
+      "id": "games",
+      "repo": "web-game-2multiple-",
+      "kind": "project",
+      "tag": [
+        "ALPHA / ДВЕ ИГРИ",
+        "ALPHA / TWO GAMES"
+      ],
+      "mark": "DR",
+      "title": "Dyrak Games",
+      "bg": "Dyrak Racing Multiplayer (до 10 играчи) и отделна GTA Collection от оригинални аркадни демота. Реалните теренни приемателни тестове предстоят.",
+      "en": "Dyrak Racing Multiplayer (up to 10 players) and a separate GTA Collection of original arcade demos. Real-device field acceptance remains pending.",
+      "links": [
+        [
+          "Код",
+          "Source",
+          "https://github.com/biramentv-ux/web-game-2multiple-"
+        ],
+        [
+          "Racing",
+          "Racing",
+          "https://web-game-2multiple.vercel.app/"
+        ],
+        [
+          "GTA Collection",
+          "GTA Collection",
+          "https://web-game-2multiple.vercel.app/gta-collection.html"
+        ]
+      ],
+      "github": {
+        "fullName": "biramentv-ux/web-game-2multiple-",
+        "language": "JavaScript",
+        "defaultBranch": "main",
+        "public": true,
+        "fork": false,
+        "archived": false,
+        "lastPush": "2026-12-13T02:54:22Z"
+      }
+    },
+    {
+      "id": "claimradar",
+      "repo": "claimradar-bg",
+      "kind": "project",
+      "tag": [
+        "ПУБЛИЧНО ДЕМО",
+        "PUBLIC DEMO"
+      ],
+      "mark": "CR",
+      "title": "ClaimRadar BG",
+      "bg": "Инструмент за изследване на твърдения на български. Hugging Face демонстрацията може да е в режим на заспиване.",
+      "en": "Tooling for investigating claims in Bulgarian. The Hugging Face demo may be sleeping.",
+      "links": [
+        [
+          "Код",
+          "Source",
+          "https://github.com/biramentv-ux/claimradar-bg"
+        ],
+        [
+          "HF Space",
+          "HF Space",
+          "https://huggingface.co/spaces/DyrakArmy/claimradar-bg"
+        ]
+      ],
+      "github": {
+        "fullName": "biramentv-ux/claimradar-bg",
+        "language": "Python",
+        "defaultBranch": "main",
+        "public": true,
+        "fork": false,
+        "archived": false,
+        "lastPush": "2026-12-02T01:25:56Z"
+      }
+    },
+    {
+      "id": "ai-lab",
+      "kind": "project",
+      "tag": [
+        "ПУБЛИЧНА ВИТРИНА",
+        "PUBLIC SHOWCASE"
+      ],
+      "mark": "LAB",
+      "title": "DYRAK AI Lab",
+      "bg": "Витрина на локален AI и приложни изследвания. Command Center не хоства LLM услуга и не публикува частни модели.",
+      "en": "Local AI and applied-research showcase. Command Center does not host an LLM service or publish private models.",
+      "links": [
+        [
+          "HF Space",
+          "HF Space",
+          "https://huggingface.co/spaces/DyrakArmy/command-center"
+        ]
+      ]
+    },
+    {
+      "id": "p2p-release",
+      "repo": "p2p-pure-releases",
+      "kind": "distribution",
+      "tag": [
+        "ИЗДАНИЯ",
+        "RELEASES"
+      ],
+      "mark": "REL",
+      "title": "P2P · Releases",
+      "bg": "Отделно публично хранилище за издания и сайта на P2P Secure Messenger, не отделен месинджър.",
+      "en": "Separate public distribution and website repository for P2P Secure Messenger, not another messenger.",
+      "links": [
+        [
+          "Хранилище",
+          "Repository",
+          "https://github.com/biramentv-ux/p2p-pure-releases"
+        ],
+        [
+          "Издания",
+          "Releases",
+          "https://github.com/biramentv-ux/p2p-pure-releases/releases"
+        ]
+      ],
+      "github": {
+        "fullName": "biramentv-ux/p2p-pure-releases",
+        "language": null,
+        "defaultBranch": "main",
+        "public": true,
+        "fork": false,
+        "archived": false,
+        "lastPush": "2026-12-04T07:07:21Z"
+      }
+    },
+    {
+      "id": "profile",
+      "repo": "biramentv-ux",
+      "kind": "identity",
+      "tag": [
+        "ПРОФИЛ",
+        "PROFILE"
+      ],
+      "mark": "DA",
+      "title": "DYRAKARMY · GitHub",
+      "bg": "Публичен профил и професионална документация за общата идентичност Light & Code.",
+      "en": "Public profile and professional documentation for the shared Light & Code identity.",
+      "links": [
+        [
+          "Хранилище",
+          "Repository",
+          "https://github.com/biramentv-ux/biramentv-ux"
+        ],
+        [
+          "Профил",
+          "Profile",
+          "https://github.com/biramentv-ux"
+        ]
+      ],
+      "github": {
+        "fullName": "biramentv-ux/biramentv-ux",
+        "language": "JavaScript",
+        "defaultBranch": "main",
+        "public": true,
+        "fork": false,
+        "archived": false,
+        "lastPush": "2026-12-24T12:30:21Z"
+      }
+    },
+    {
+      "id": "portfolio",
+      "repo": "biramentv-ux.github.io",
+      "kind": "identity",
+      "tag": [
+        "ВИТРИНА",
+        "PORTFOLIO"
+      ],
+      "mark": "IO",
+      "title": "Light & Code · Portfolio",
+      "bg": "Този публичен GitHub Pages каталог, общи дизайн токени и проектни връзки.",
+      "en": "This public GitHub Pages directory, shared design tokens and project links.",
+      "links": [
+        [
+          "Код",
+          "Source",
+          "https://github.com/biramentv-ux/biramentv-ux.github.io"
+        ],
+        [
+          "Визуален стандарт",
+          "Design system",
+          "brand.html"
+        ]
+      ],
+      "github": {
+        "fullName": "biramentv-ux/biramentv-ux.github.io",
+        "language": "HTML",
+        "defaultBranch": "main",
+        "public": true,
+        "fork": false,
+        "archived": false,
+        "lastPush": "2026-12-23T19:16:35Z"
+      }
+    },
+    {
+      "id": "agentgpt",
+      "repo": "AgentGPT",
+      "kind": "fork",
+      "tag": [
+        "ВЪНШЕН FORK",
+        "UPSTREAM FORK"
+      ],
+      "mark": "AG",
+      "title": "AgentGPT",
+      "bg": "Публичен fork на reworkd/AgentGPT за автономни браузърни агенти. Първоначалният проект е на Reworkd.",
+      "en": "Public fork of reworkd/AgentGPT for browser-based AI agents. Original work belongs to Reworkd.",
+      "links": [
+        [
+          "Fork",
+          "Fork",
+          "https://github.com/biramentv-ux/AgentGPT"
+        ],
+        [
+          "Оригинал",
+          "Upstream",
+          "https://github.com/reworkd/AgentGPT"
+        ]
+      ],
+      "github": {
+        "fullName": "biramentv-ux/AgentGPT",
+        "language": "TypeScript",
+        "defaultBranch": "main",
+        "public": true,
+        "fork": true,
+        "archived": false,
+        "lastPush": "2026-12-03T20:49:23Z"
+      }
+    }
+  ]
+}
